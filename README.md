@@ -109,3 +109,6 @@ streamlit run data/app_file_uploader.py
 - `.env` 放在项目根目录
 - 内容为 `DASHSCOPE_API_KEY=...`
 
+- ## 项目运行截图<img width="1076" height="831" alt="屏幕截图 2026-04-19 214431" src="https://github.com/user-attachments/assets/0376311f-fcdb-484a-abc7-a5b960dbcf04" />
+
+
